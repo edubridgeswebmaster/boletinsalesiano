@@ -29,6 +29,7 @@ Actualizado: 07/12/2026
 
 ## Hecho
 
+- [x] 07/12 — Rol «Redactor» (Autor + editar noticias ajenas) para `rluna`: elige la firma de sus publicaciones sin tocar páginas ni ajustes.
 - [x] 07/12 — Avatares de autores: 27 cuentas nuevas (`@comunicadores.red`) y 14 existentes con foto y cargo; 41 avatares locales, sin Gravatar. Padres con el formato «P. Nombre Apellido, sdb» (13 cuentas).
 
 - [x] 07/12 — `/root/respaldo-boletin/` borrado (restos de octubre: fotos originales, copias `.sql` y `.tgz`; 6,5 GB), sin descargarlo, por decisión de Rodolfo. Scripts y listas guardados en `_insumos`. Cuota: de 11,85 a 6,47 GB.
