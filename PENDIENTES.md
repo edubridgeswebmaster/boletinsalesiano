@@ -4,9 +4,6 @@ Actualizado: 07/12/2026
 
 ## En curso
 
-- [ ] **⚠ VENCIDO (30/11): revisar 404 de los tamaños retirados**; hacerlo antes de borrar nada. Si no hay, borrar `borrar/tamanos-2026-11-24` (645 MB en disco; 609 MB de contenido). Comando en el servidor:
-  `grep -E '" 404 ' /etc/apache2/logs/domlogs/boletinsalesiano.pe-ssl_log | grep -E '\-(485|324)x[0-9]+\.' | tail -10`
-- [ ] **Apartar a `borrar/` el script `/home/b0let1n/limpiar-tamanos.php`**, que sigue en la carpeta del usuario (`estimar-verticales.php` ya está apartado).
 - [ ] **Archivar los 3 chats del grupo boletinsalesiano.pe** en Cowork cuando cada uno haya volcado lo pendiente.
 - [ ] **Prueba en el editor de bloques:** como Autor, arrastrar un PNG a un bloque Imagen y comprobar que el mensaje se entiende.
 - [ ] **Borrar las fotos de prueba** de la biblioteca (`IMG_20261121_155855` ×2 y la JPG subida como Autor).
@@ -29,6 +26,9 @@ Actualizado: 07/12/2026
 - [ ] **Otros sitios salesianos en `C:\dev\www`:** revisar qué merece repositorio en GitHub (código propio) y qué va a los backups de Drive (sitios completos).
 
 ## Hecho
+
+- [x] 07/12 — 404 revisados (cero peticiones a los tamaños retirados desde el 24/11) y `borrar/tamanos-2026-11-24` borrado (645 MB). `limpiar-tamanos.php` apartado a `borrar/`.
+- [x] 07/12 — Acceso SSH de Claude Code al servidor con la clave dedicada `claude-castelnuovo`.
 
 - [x] 07/12 — `CLAUDE.md` creado y subido al repositorio (en este mismo commit).
 - [x] 24/11 — `.gitattributes` (LF como en el servidor) y revisión de `.php.error.log` (solo Roundcube, sin acción).

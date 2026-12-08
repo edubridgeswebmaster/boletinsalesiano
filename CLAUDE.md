@@ -18,9 +18,11 @@ Al empezar, lee en este orden: `PENDIENTES.md`, `BITACORA.md` (las entradas más
 
 ## Cómo trabajamos (obligatorio)
 
-- **Claude no tiene acceso al servidor.** Rodolfo ejecuta los comandos como root por PuTTY y pega la salida.
-- **Indica siempre DÓNDE se ejecuta cada comando:** PuTTY (servidor), PowerShell (PC Windows) o terminal de Laragon.
-- Comandos de servidor en **bloques cortos, uno por pegado** (PuTTY a veces desordena líneas pegadas juntas).
+- **Claude tiene acceso SSH al servidor como root** (desde el 07/12/2026), con la clave dedicada:
+  `ssh -i ~/.ssh/claude-castelnuovo -o IdentitiesOnly=yes -o BatchMode=yes root@chianti.castelnuovo.net '<comando>'`
+  La clave vale para todas las cuentas del VPS. Para revocarla, se borra su línea (`claude-code …`) de `/root/.ssh/authorized_keys`.
+- **Lo de solo lectura (diagnóstico) Claude lo ejecuta directamente. Cualquier cambio** (mover, editar, borrar, purgar cachés, wp-cli que escriba) **necesita la aprobación previa de Rodolfo**, explicando qué hará y cómo se deshace.
+- Si Rodolfo prefiere ejecutar algo él mismo, indica siempre DÓNDE: PuTTY (servidor), PowerShell (PC Windows) o terminal de Laragon, en **bloques cortos, uno por pegado** (PuTTY a veces desordena líneas pegadas juntas).
 - Siempre: diagnóstico de solo lectura antes de actuar → simulación antes de cambios en lote → copia de seguridad antes de modificar → verificación después de cada paso → comando para deshacer.
 - Lo prescindible no se borra: se mueve a `/home/b0let1n/borrar/` y se elimina días después.
 - Al terminar en el servidor: `chown` al usuario `b0let1n` y borrar cualquier `error_log` de root dentro de `public_html`.
