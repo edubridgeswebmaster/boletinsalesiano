@@ -4,18 +4,17 @@ Actualizado: 07/12/2026
 
 ## En curso
 
-- [ ] **⚠ URGENTE: copias de seguridad.** Diagnóstico del 07/12: el VPS **no hace ninguna copia** (backups de cPanel desactivados, `BACKUPENABLE: 'no'`; `/backup` vacío; rclone instalado pero sin configurar). La única copia completa es la del PC de Rodolfo, anterior al 24/11 (además, BD del 07/12 en `respaldos/db-2026-12-07.sql.gz`, dentro del propio servidor). Hay que respaldar 6,3 GB de archivos y 81 MB de base de datos. Plan: Google Drive de TVP con rclone y cron (necesita que Rodolfo autorice la cuenta de Drive) o desde el panel edubridges.com/admin.
+- [ ] **⚠ URGENTE: copias de seguridad.** Diagnóstico del 07/12: el VPS **no hace ninguna copia** (backups de cPanel desactivados, `BACKUPENABLE: 'no'`; `/backup` vacío; rclone instalado pero sin configurar). La única copia completa es la del PC de Rodolfo, anterior al 24/11 (además, BD del 07/12 en `respaldos/db-2026-12-07.sql.gz`, dentro del propio servidor). Hay que respaldar 6,3 GB de archivos y 81 MB de base de datos. **Decisión (07/12): las copias se harán fuera del servidor creando una instancia de backup en el panel edubridges.com/cx**, como último paso de esta tanda. Después: (1) **quitar `/root/mantenimiento/`** (script y configuración de rclone instalados el 07/12 y sin usar) para que no haya dos sistemas de copias; (2) quitar `respaldos/db-2026-12-07.sql.gz` cuando cx haya hecho la primera copia externa; (3) fijar la retención y el informe automático.
 - [ ] **Archivar los 3 chats del grupo boletinsalesiano.pe** en Cowork cuando cada uno haya volcado lo pendiente.
 - [ ] **Prueba en el editor de bloques:** como Autor, arrastrar un PNG a un bloque Imagen y comprobar que el mensaje se entiende.
 
 ## Próximos
 
 - [ ] **Enviar a TVP el informe corregido** (`261207 boletinsalesiano.pe - Informe de optimización`, Word y PDF en OneDrive). Revisarlo antes en Word.
-- [ ] **CSS crítico:** comprobar a simple vista, en un móvil, que la portada no parpadea al cargar (los 18 archivos están generados y en uso).
+- [ ] **CSS crítico:** comprobar a simple vista, en un móvil real, que la portada no parpadea al cargar. Técnicamente está bien montado: 65 KB de CSS crítico en línea y 6 hojas de estilo diferidas (07/12).
 - [ ] **Avatares de autores:** subirlos y purgar (`wp litespeed-purge all --allow-root`).
-- [ ] **`respaldos/`** (1,8 MB más la BD del 07/12): no se borra hasta que haya copias en Drive.
-- [ ] **Fotos subidas dos veces por redacción:** 515 copias repetidas (mismo autor, título y día) entre 2023 y 2026; 255 son de 2026. Solo los archivos principales suman 153 MB, sin contar sus tamaños. Antes de limpiar hay que comprobar cuáles se usan (destacadas o dentro de las noticias), con simulación previa. Recordar al equipo que no repita las subidas.
-- [ ] **`session.gc_divisor = 0`** sigue en ea-php80 a ea-php83 (no las usa este sitio). Corregirlas si alguna otra cuenta del VPS da el mismo aviso.
+- [ ] **`respaldos/`** (1,8 MB más la BD del 07/12): no se borra hasta que haya copias externas.
+- [ ] **Fotos subidas dos veces por redacción:** 514 copias repetidas (mismo autor, título y día) entre 2023 y 2026. **194 no se usan en ninguna parte** (ni como destacada ni dentro de una entrada o página); las otras 320 sí se usan (44 como destacada, unas 287 dentro del contenido), así que no se tocan. Los archivos principales de las 514 suman 153 MB. Limpieza posible de las 194, siempre con simulación y después de tener copias externas. Recordar al equipo que no repita las subidas.
 
 ## Más adelante
 
@@ -27,6 +26,8 @@ Actualizado: 07/12/2026
 - [ ] **Otros sitios salesianos en `C:\dev\www`:** revisar qué merece repositorio en GitHub (código propio) y qué va a los backups de Drive (sitios completos).
 
 ## Hecho
+
+- [x] 07/12 — `session.gc_divisor` en las demás versiones de PHP: no hace falta tocarlas. De 46 sitios del VPS, 45 usan ea-php84 (ya corregido) y solo mariareina.net (`itin3r4`) usa ea-php83, sin ningún aviso en sus registros.
 
 - [x] 07/12 — `session.gc_divisor` a 1000 en ea-php84 (API de WHM); wp-cli ya no da el aviso.
 - [x] 07/12 — `borrar/` vaciado (6 archivos, 436 KB).

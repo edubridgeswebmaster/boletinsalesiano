@@ -4,6 +4,11 @@ Las entradas más recientes, arriba.
 
 ## 07/12/2026
 
+- **Copias de seguridad, cambio de plan:** Rodolfo prefiere no usar rclone con el Drive de TVP desde el propio servidor. Las copias se harán con una instancia de backup en el panel **edubridges.com/cx**, como último paso. Se había instalado `/root/mantenimiento/backup-drive.sh` y `sitios/boletinsalesiano.conf` (rclone, remoto `bs`); el remoto no llegó a crearse y no se subió nada. Se quitará `/root/mantenimiento/` cuando cx instale lo suyo.
+- **Fotos duplicadas, análisis de uso:** de 514 copias repetidas, 44 son imagen destacada, unas 287 aparecen dentro del contenido de entradas o páginas, y **194 no se usan en ninguna parte**; 509 están adjuntas a una entrada.
+- **`session.gc_divisor` en otras versiones de PHP:** 45 de 46 sitios del VPS usan ea-php84 (corregido). Solo mariareina.net (`itin3r4`) usa ea-php83, sin ningún aviso en sus registros. ea-php80 a ea-php83 se dejan como están.
+- **CSS crítico en móvil:** la portada lleva 65 KB de CSS crítico en línea (`#litespeed-ccss`) y 6 hojas de estilo diferidas con `preload` y `onload`. No se pudo medir el parpadeo en el navegador integrado (estaba en segundo plano); queda verlo en un móvil real.
+
 - **Copia de la BD en el servidor:** `wp db export --single-transaction` → `/home/b0let1n/respaldos/db-2026-12-07.sql.gz` (5 MB comprimida, 47 MB de SQL, 39 de 39 tablas, `gzip -t` correcto, permisos 600). Es provisional: sigue dentro del mismo servidor.
 - **`session.gc_divisor` corregido en ea-php84:** de 0 a 1000 con `whmapi1 php_ini_set_directives` (así cPanel no lo deshace). Copia previa: `/root/php.ini.ea-php84.2026-12-07`. Deshacer: `whmapi1 php_ini_set_directives version=ea-php84 directive-1=session.gc_divisor:0`. PHP ya no da el aviso y el sitio responde 200. Las versiones ea-php80 a ea-php83 siguen en 0 (este sitio no las usa).
 - **`borrar/` vaciado:** `limpiar-tamanos.php`, `estimar-verticales.php`, `descarga/error_log`, `fondos-originales/` (65.jpg y mob.jpg) y `error_log-wp-admin-includes-2026-11-19`; 436 KB. `respaldos/` se conserva.
