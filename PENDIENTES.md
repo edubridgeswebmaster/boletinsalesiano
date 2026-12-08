@@ -4,18 +4,18 @@ Actualizado: 07/12/2026
 
 ## En curso
 
-- [ ] **⚠ URGENTE: copias de seguridad.** Diagnóstico del 07/12: el VPS **no hace ninguna copia** (backups de cPanel desactivados, `BACKUPENABLE: 'no'`; `/backup` vacío; rclone instalado pero sin configurar). La única copia completa es la del PC de Rodolfo, anterior al 24/11. Hay que respaldar 6,3 GB de archivos y 81 MB de base de datos. Plan: Google Drive de TVP con rclone y cron (necesita que Rodolfo autorice la cuenta de Drive) o desde el panel edubridges.com/admin.
-- [ ] **`session.gc_divisor = 0`** en `/opt/cpanel/ea-php84/root/etc/php.ini` (línea 1295): provoca el aviso de wp-cli y los `error_log` de root. Corregirlo a 1000 con el MultiPHP INI Editor de WHM (afecta a todo el VPS; `gc_probability` es 0, así que no cambia la limpieza de sesiones).
+- [ ] **⚠ URGENTE: copias de seguridad.** Diagnóstico del 07/12: el VPS **no hace ninguna copia** (backups de cPanel desactivados, `BACKUPENABLE: 'no'`; `/backup` vacío; rclone instalado pero sin configurar). La única copia completa es la del PC de Rodolfo, anterior al 24/11 (además, BD del 07/12 en `respaldos/db-2026-12-07.sql.gz`, dentro del propio servidor). Hay que respaldar 6,3 GB de archivos y 81 MB de base de datos. Plan: Google Drive de TVP con rclone y cron (necesita que Rodolfo autorice la cuenta de Drive) o desde el panel edubridges.com/admin.
 - [ ] **Archivar los 3 chats del grupo boletinsalesiano.pe** en Cowork cuando cada uno haya volcado lo pendiente.
 - [ ] **Prueba en el editor de bloques:** como Autor, arrastrar un PNG a un bloque Imagen y comprobar que el mensaje se entiende.
 
 ## Próximos
 
-- [ ] **Corregir el informe del 18/11:** «5 o 6 tamaños» → 8 tamaños; añadir el límite de 1.920 px en el lado más largo, los avisos claros al subir y la retirada de `td_485x360` y `td_324x400` (609 MB más).
-- [ ] **CSS crítico:** 11 tipos de página generados (18-22/11); revisar que no haya parpadeo y purgar.
+- [ ] **Enviar a TVP el informe corregido** (`261207 boletinsalesiano.pe - Informe de optimización`, Word y PDF en OneDrive). Revisarlo antes en Word.
+- [ ] **CSS crítico:** comprobar a simple vista, en un móvil, que la portada no parpadea al cargar (los 18 archivos están generados y en uso).
 - [ ] **Avatares de autores:** subirlos y purgar (`wp litespeed-purge all --allow-root`).
-- [ ] **Borrar el resto de `/home/b0let1n/borrar/` y `/respaldos/`** cuando Rodolfo lo confirme. Al 07/12: `borrar/` ocupa unos 450 KB (dos fondos originales, un `error_log` antiguo y dos scripts); `respaldos/` ocupa 1,8 MB (copias de mu-plugins y de `postmeta` del 24/11).
-- [ ] **Fotos subidas dos veces por redacción:** se repiten subidas de la misma foto (archivos `-1`, `-2`; por ejemplo «NAVIDAD QUE TRANSFORMA 1, 8 y 10» del 07/12). Revisar y, si conviene, recordárselo al equipo.
+- [ ] **`respaldos/`** (1,8 MB más la BD del 07/12): no se borra hasta que haya copias en Drive.
+- [ ] **Fotos subidas dos veces por redacción:** 515 copias repetidas (mismo autor, título y día) entre 2023 y 2026; 255 son de 2026. Solo los archivos principales suman 153 MB, sin contar sus tamaños. Antes de limpiar hay que comprobar cuáles se usan (destacadas o dentro de las noticias), con simulación previa. Recordar al equipo que no repita las subidas.
+- [ ] **`session.gc_divisor = 0`** sigue en ea-php80 a ea-php83 (no las usa este sitio). Corregirlas si alguna otra cuenta del VPS da el mismo aviso.
 
 ## Más adelante
 
@@ -27,6 +27,12 @@ Actualizado: 07/12/2026
 - [ ] **Otros sitios salesianos en `C:\dev\www`:** revisar qué merece repositorio en GitHub (código propio) y qué va a los backups de Drive (sitios completos).
 
 ## Hecho
+
+- [x] 07/12 — `session.gc_divisor` a 1000 en ea-php84 (API de WHM); wp-cli ya no da el aviso.
+- [x] 07/12 — `borrar/` vaciado (6 archivos, 436 KB).
+- [x] 07/12 — Informe del 18/11 corregido y actualizado (Word y PDF en OneDrive; copia en `informes/`).
+- [x] 07/12 — CSS crítico revisado: 18 archivos generados (18-26/11); portada y categorías lo usan.
+- [x] 07/12 — Copia de la BD en el servidor: `respaldos/db-2026-12-07.sql.gz` (39 tablas, 5 MB).
 
 - [x] 07/12 — Carpeta antigua `C:\dev\salesianos\www\boletinsalesiano` borrada.
 - [x] 07/12 — Fotos de prueba: ya no están en la biblioteca (ni `IMG_20261121_*` ni subidas de `rodolfovelardeg`).

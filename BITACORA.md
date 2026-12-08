@@ -4,6 +4,12 @@ Las entradas más recientes, arriba.
 
 ## 07/12/2026
 
+- **Copia de la BD en el servidor:** `wp db export --single-transaction` → `/home/b0let1n/respaldos/db-2026-12-07.sql.gz` (5 MB comprimida, 47 MB de SQL, 39 de 39 tablas, `gzip -t` correcto, permisos 600). Es provisional: sigue dentro del mismo servidor.
+- **`session.gc_divisor` corregido en ea-php84:** de 0 a 1000 con `whmapi1 php_ini_set_directives` (así cPanel no lo deshace). Copia previa: `/root/php.ini.ea-php84.2026-12-07`. Deshacer: `whmapi1 php_ini_set_directives version=ea-php84 directive-1=session.gc_divisor:0`. PHP ya no da el aviso y el sitio responde 200. Las versiones ea-php80 a ea-php83 siguen en 0 (este sitio no las usa).
+- **`borrar/` vaciado:** `limpiar-tamanos.php`, `estimar-verticales.php`, `descarga/error_log`, `fondos-originales/` (65.jpg y mob.jpg) y `error_log-wp-admin-includes-2026-11-19`; 436 KB. `respaldos/` se conserva.
+- **CSS crítico revisado:** 18 archivos en `wp-content/litespeed/ccss/` (18-26/11). La portada y las categorías llevan el CSS crítico; las búsquedas no, porque no se guardan en caché.
+- **Fotos duplicadas:** 515 adjuntos repetidos (mismo autor, título y día de subida) entre 2023 y 2026, 255 de ellos de 2026. Solo los archivos principales suman 153 MB. Sin acción por ahora.
+- **Informe del 18/11 corregido:** `261207 boletinsalesiano.pe - Informe de optimización.docx` en `OneDrive\Edubridges\Clientes\boletinsalesiano.pe\` (PDF en `OneDrive\Edubridges\PDF\`; copia en `informes/`). Cambios: fecha en español; «5 o 6 tamaños» pasa a 8; el límite de 1.920 px se aplica al lado más largo; sección «Actualización del 7 de diciembre de 2026» (compresión al subir, avisos, tamaños retirados, CSS crítico y nota de corrección); tres filas de la tabla de pendientes marcadas como hechas. Se editó el XML con PowerShell (no hay Python ni LibreOffice en el PC) y el PDF se exportó con Word.
 - **Diagnóstico (solo lectura, por SSH):**
   - **Copias de seguridad: no hay ninguna en el servidor.** Los backups de cPanel están desactivados (`BACKUPENABLE: 'no'`), aunque el cron de `/usr/local/cpanel/bin/backup` siga cada noche a las 2:00; `/backup` está vacío; rclone está instalado, pero sin `rclone.conf`. El sitio ocupa 6,3 GB y la BD 81 MB (73 MB el 24/11).
   - **`session.gc_divisor = 0`** en `/opt/cpanel/ea-php84/root/etc/php.ini`, línea 1295: es el origen del aviso de wp-cli. `session.gc_probability` es 0.
