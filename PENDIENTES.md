@@ -29,6 +29,7 @@ Actualizado: 07/12/2026
 
 ## Hecho
 
+- [x] 07/12 — Roles: `CSC` y `rluna` como Redactor; 33 cuentas de autor pasan a colaborador (solo firmas).
 - [x] 07/12 — Rol «Redactor» (Autor + editar noticias ajenas) para `rluna`: elige la firma de sus publicaciones sin tocar páginas ni ajustes.
 - [x] 07/12 — Avatares de autores: 27 cuentas nuevas (`@comunicadores.red`) y 14 existentes con foto y cargo; 41 avatares locales, sin Gravatar. Padres con el formato «P. Nombre Apellido, sdb» (13 cuentas).
 
