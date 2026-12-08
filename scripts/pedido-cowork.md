@@ -1,12 +1,12 @@
 # Pedido para Cowork: actualizar bitácora y pendientes
 
 Uso: en una tarea de Cowork del proyecto, escribe
-"Sigue scripts\pedido-cowork.md de C:\dev\salesianos\www\boletinsalesiano con este resumen:"
+"Sigue scripts\pedido-cowork.md de C:\dev\salesianos\www\boletinsalesiano-pe con este resumen:"
 y pega debajo el "Resumen para Cowork" de la sesión.
 
 ## Instrucciones para Claude
 
-Trabaja solo dentro de C:\dev\salesianos\www\boletinsalesiano y no modifiques nada fuera de esa carpeta.
+Trabaja solo dentro de C:\dev\salesianos\www\boletinsalesiano-pe y no modifiques nada fuera de esa carpeta.
 
 Con el resumen de la sesión que se te pegue:
 

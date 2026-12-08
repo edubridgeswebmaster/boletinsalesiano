@@ -1,5 +1,5 @@
 # Trae al PC una copia de los archivos propios instalados en el servidor.
-# Uso: abre PowerShell en C:\dev\www\boletinsalesiano y ejecuta:
+# Uso: abre PowerShell en C:\dev\salesianos\www\boletinsalesiano-pe y ejecuta:
 #   .\scripts\traer-del-servidor.ps1
 # Requiere el cliente OpenSSH de Windows (scp). Si el SSH del servidor no usa
 # el puerto 22, cambia $Puerto.

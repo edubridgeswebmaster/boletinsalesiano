@@ -4,6 +4,8 @@ Actualizado: 07/12/2026
 
 ## En curso
 
+- [ ] **Borrar la carpeta antigua `C:\dev\salesianos\www\boletinsalesiano`** (solo queda una `.git` vacía) cuando ninguna sesión de Code la tenga abierta, y abrir las sesiones nuevas en `boletinsalesiano-pe`.
+
 - [ ] **Archivar los 3 chats del grupo boletinsalesiano.pe** en Cowork cuando cada uno haya volcado lo pendiente.
 - [ ] **Prueba en el editor de bloques:** como Autor, arrastrar un PNG a un bloque Imagen y comprobar que el mensaje se entiende.
 - [ ] **Borrar las fotos de prueba** de la biblioteca (`IMG_20261121_155855` ×2 y la JPG subida como Autor).
@@ -26,6 +28,8 @@ Actualizado: 07/12/2026
 - [ ] **Otros sitios salesianos en `C:\dev\www`:** revisar qué merece repositorio en GitHub (código propio) y qué va a los backups de Drive (sitios completos).
 
 ## Hecho
+
+- [x] 07/12 — Carpeta local trasladada a `C:\dev\salesianos\www\boletinsalesiano-pe`.
 
 - [x] 07/12 — 404 revisados (cero peticiones a los tamaños retirados desde el 24/11) y `borrar/tamanos-2026-11-24` borrado (645 MB). `limpiar-tamanos.php` apartado a `borrar/`.
 - [x] 07/12 — Acceso SSH de Claude Code al servidor con la clave dedicada `claude-castelnuovo`.

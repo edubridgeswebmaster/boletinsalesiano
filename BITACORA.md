@@ -4,6 +4,8 @@ Las entradas más recientes, arriba.
 
 ## 07/12/2026
 
+- **Carpeta local trasladada** de `C:\dev\salesianos\www\boletinsalesiano` a `C:\dev\salesianos\www\boletinsalesiano-pe`, según la convención de `C:\dev\entorno` (dominio con guiones). No se pudo renombrar porque la sesión de Code la tenía abierta; se movió el contenido, `.git` incluido (`git fsck` sin errores). Rutas actualizadas en `README.md`, `scripts\pedido-cowork.md` y `scripts\traer-del-servidor.ps1`, y la entrada de `C:\dev\entorno\sitios.json` pasó a `migrado`. El repositorio de GitHub sigue llamándose `boletinsalesiano`.
+
 - **Acceso SSH de Claude Code al servidor:** clave dedicada `claude-castelnuovo` (ed25519, en `C:\Users\Rodolfo\.ssh\`) añadida al final de `/root/.ssh/authorized_keys`, con la etiqueta `claude-code boletinsalesiano`. Entra como root, así que sirve para todas las cuentas del VPS. Para revocarla, se borra esa línea. Nota: `ssh-keygen -N '""'` en PowerShell 7 guarda la frase de paso literal `""`; se quitó con `ssh-keygen -p`.
 - **Revisión de 404 de `td_485x360` y `td_324x400`:** el registro actual solo cubría el 07/12 (cPanel lo rota), así que se buscó también en `/home/b0let1n/logs/boletinsalesiano.pe-ssl_log-{Nov,Dec}-2026.gz` y en los de http. Desde el 24/11, cero peticiones a esos tamaños. Solo hubo 2 errores 404 del 14/11, anteriores a la retirada. Las últimas peticiones directas (16-17/11, desde la portada y las búsquedas) respondieron 200.
 - **Borrado `/home/b0let1n/borrar/tamanos-2026-11-24`:** 17.731 archivos, 645 MB en disco. `/home/b0let1n` ocupa ahora 6,8 GB; el disco del VPS está al 48 % (106 de 237 GB).

@@ -1,7 +1,7 @@
 # boletinsalesiano.pe — carpeta del proyecto
 
 Carpeta local de trabajo para el sitio del Boletín Salesiano (TVP) y su mantenimiento.
-Ruta: `C:\dev\salesianos\www\boletinsalesiano`
+Ruta: `C:\dev\salesianos\www\boletinsalesiano-pe`
 
 ## Estructura
 
