@@ -4,6 +4,13 @@ Las entradas más recientes, arriba.
 
 ## 07/12/2026
 
+- **Diagnóstico (solo lectura, por SSH):**
+  - **Copias de seguridad: no hay ninguna en el servidor.** Los backups de cPanel están desactivados (`BACKUPENABLE: 'no'`), aunque el cron de `/usr/local/cpanel/bin/backup` siga cada noche a las 2:00; `/backup` está vacío; rclone está instalado, pero sin `rclone.conf`. El sitio ocupa 6,3 GB y la BD 81 MB (73 MB el 24/11).
+  - **`session.gc_divisor = 0`** en `/opt/cpanel/ea-php84/root/etc/php.ini`, línea 1295: es el origen del aviso de wp-cli. `session.gc_probability` es 0.
+  - **Fotos de prueba:** ya no están en la biblioteca.
+  - **Redacción** sube a veces la misma foto dos veces (archivos `-1`, `-2`).
+  - **PageSpeed:** la API pública respondió 429 (cuota agotada); queda para el 15/12.
+
 - **Carpeta local trasladada** de `C:\dev\salesianos\www\boletinsalesiano` a `C:\dev\salesianos\www\boletinsalesiano-pe`, según la convención de `C:\dev\entorno` (dominio con guiones). No se pudo renombrar porque la sesión de Code la tenía abierta; se movió el contenido, `.git` incluido (`git fsck` sin errores). Rutas actualizadas en `README.md`, `scripts\pedido-cowork.md` y `scripts\traer-del-servidor.ps1`, y la entrada de `C:\dev\entorno\sitios.json` pasó a `migrado`. El repositorio de GitHub sigue llamándose `boletinsalesiano`.
 
 - **Acceso SSH de Claude Code al servidor:** clave dedicada `claude-castelnuovo` (ed25519, en `C:\Users\Rodolfo\.ssh\`) añadida al final de `/root/.ssh/authorized_keys`, con la etiqueta `claude-code boletinsalesiano`. Entra como root, así que sirve para todas las cuentas del VPS. Para revocarla, se borra esa línea. Nota: `ssh-keygen -N '""'` en PowerShell 7 guarda la frase de paso literal `""`; se quitó con `ssh-keygen -p`.
