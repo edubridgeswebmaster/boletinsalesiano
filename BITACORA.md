@@ -2,7 +2,16 @@
 
 Las entradas más recientes, arriba.
 
+## 07/12/2026
+
+- **`CLAUDE.md` creado** en la raíz del proyecto: ficha del sitio y del servidor, método de trabajo (dónde se ejecuta cada comando: PuTTY, PowerShell o terminal de Laragon; bloques cortos; diagnóstico, copia, verificación y forma de deshacer; carpeta `borrar/`) y cierre de cada tanda (bitácora, pendientes, commit solo con aprobación). Permite seguir el proyecto desde Claude Code.
+- **Organización de los chats:** grupo «boletinsalesiano.pe» en Cowork; títulos con el formato «dominio · AAAA-MM-DD · tema»; cada chat vuelca lo que falte a `BITACORA.md` y `PENDIENTES.md` antes de archivarse.
+- **Lección (24/11):** si `BITACORA.md` o `PENDIENTES.md` están abiertos en un editor, este puede volver a guardar la versión vieja encima de los cambios. Cerrarlos o recargarlos antes de que Claude los edite.
+
 ## 24/11/2026
+
+- **Repositorio:** añadido `.gitattributes` para guardar los archivos con saltos de línea LF, como en el servidor (excepto `*.ps1` en CRLF y `*.docx` como binario).
+- **`/home/b0let1n/logs/.php.error.log` revisado:** solo avisos «Deprecated» del webmail Roundcube de cPanel del 22/11; no afectan al sitio. Sin acción.
 
 - **Tamaños `td_485x360` y `td_324x400` retirados.** Diagnóstico: cero peticiones directas desde el 18/11; Jetpack los sirve recortando la foto principal (`?resize=`), así que los archivos del disco no se usaban. El `td_218x150` se conserva: el móvil lo pide directamente al cargar más noticias por AJAX.
   - `tamanos-imagen.php`: añadidos a la lista de tamaños que no se generan (copia: `respaldos/tamanos-imagen.php.2026-11-24`).
