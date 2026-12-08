@@ -12,8 +12,10 @@ Actualizado: 07/12/2026
 
 - [ ] **Enviar a TVP el informe corregido** (`261207 boletinsalesiano.pe - Informe de optimización`, Word y PDF en OneDrive). Revisarlo antes en Word.
 - [ ] **CSS crítico:** comprobar a simple vista, en un móvil real, que la portada no parpadea al cargar. Técnicamente está bien montado: 65 KB de CSS crítico en línea y 6 hojas de estilo diferidas (07/12).
-- [ ] **Avatares de autores:** subirlos y purgar (`wp litespeed-purge all --allow-root`).
-- [ ] **`respaldos/`** (1,8 MB más la BD del 07/12): no se borra hasta que haya copias externas.
+- [ ] **Autores sin foto que siguen publicando:** `rluna` (firma «CSC»), Juan Uriel, Andrea Buenaño, Angela Hidalgo, Miguel Seminario, sdb, Agencia ANS y Líderes en Comunicación, entre otros. Decidir si `rluna` debe firmar como «Centro Salesiano de Comunicación» (o pasar sus noticias a `CSC`) y conseguir las imágenes que falten.
+- [ ] **Cuentas inactivas:** 15 suscriptores de 2023-2024 sin actividad y 11 colaboradores sin ninguna noticia. Revisar si deben seguir existiendo.
+- [ ] **Apartado el 07/12 en `borrar/avatares-2026-12-07`** (script, tabla e imágenes de trabajo): borrar dentro de unos días.
+- [ ] **`respaldos/`** (1,8 MB, más la BD del 07/12 y la de antes de los autores): no se borra hasta que haya copias externas.
 - [ ] **Fotos subidas dos veces por redacción:** 514 copias repetidas (mismo autor, título y día) entre 2023 y 2026. **194 no se usan en ninguna parte** (ni como destacada ni dentro de una entrada o página); las otras 320 sí se usan (44 como destacada, unas 287 dentro del contenido), así que no se tocan. Los archivos principales de las 514 suman 153 MB. Limpieza posible de las 194, siempre con simulación y después de tener copias externas. Recordar al equipo que no repita las subidas.
 
 ## Más adelante
@@ -26,6 +28,8 @@ Actualizado: 07/12/2026
 - [ ] **Otros sitios salesianos en `C:\dev\www`:** revisar qué merece repositorio en GitHub (código propio) y qué va a los backups de Drive (sitios completos).
 
 ## Hecho
+
+- [x] 07/12 — Avatares de autores: 27 cuentas nuevas (`@comunicadores.red`) y 14 existentes con foto y cargo; 41 avatares locales, sin Gravatar. Padres con el formato «Nombre Apellido, sdb».
 
 - [x] 07/12 — `/root/respaldo-boletin/` borrado (restos de octubre: fotos originales, copias `.sql` y `.tgz`; 6,5 GB), sin descargarlo, por decisión de Rodolfo. Scripts y listas guardados en `_insumos`. Cuota: de 11,85 a 6,47 GB.
 
