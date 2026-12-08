@@ -4,7 +4,7 @@ Actualizado: 07/12/2026
 
 ## En curso
 
-- [ ] **⚠ URGENTE: copias de seguridad.** Diagnóstico del 07/12: el VPS **no hace ninguna copia** (backups de cPanel desactivados, `BACKUPENABLE: 'no'`; `/backup` vacío; rclone instalado pero sin configurar). La única copia completa es la del PC de Rodolfo, anterior al 24/11 (además, BD del 07/12 en `respaldos/db-2026-12-07.sql.gz`, dentro del propio servidor). Hay que respaldar 6,3 GB de archivos y 81 MB de base de datos. **Decisión (07/12): las copias se harán fuera del servidor creando una instancia de backup en el panel edubridges.com/cx**, como último paso de esta tanda. Después: (1) **quitar `/root/mantenimiento/`** (script y configuración de rclone instalados el 07/12 y sin usar) para que no haya dos sistemas de copias; (2) quitar `respaldos/db-2026-12-07.sql.gz` cuando cx haya hecho la primera copia externa; (3) fijar la retención y el informe automático.
+- [ ] **⚠ URGENTE: copias de seguridad.** Diagnóstico del 07/12: el VPS **no hace ninguna copia** (backups de cPanel desactivados, `BACKUPENABLE: 'no'`; `/backup` vacío; rclone instalado pero sin configurar). La única copia completa es la del PC de Rodolfo, anterior al 24/11 (además, BD del 07/12 en `respaldos/db-2026-12-07.sql.gz`, dentro del propio servidor). Hay que respaldar 6,3 GB de archivos y 81 MB de base de datos. **Decisión (07/12): las copias se harán fuera del servidor creando una instancia de backup en el panel edubridges.com/cx**, como último paso de esta tanda. En el servidor ya está el ejecutor de edubridges (`/root/ejecutor-vps/`, del 20/10), sin este sitio configurado; al configurarlo, dejar ese directorio con permisos 700 (hoy `drwx---rwx`). Después: (1) **quitar `/root/mantenimiento/`** (script y configuración de rclone instalados el 07/12 y sin usar) para que no haya dos sistemas de copias; (2) quitar `respaldos/db-2026-12-07.sql.gz` cuando cx haya hecho la primera copia externa; (3) fijar la retención y el informe automático.
 - [ ] **Archivar los 3 chats del grupo boletinsalesiano.pe** en Cowork cuando cada uno haya volcado lo pendiente.
 - [ ] **Prueba en el editor de bloques:** como Autor, arrastrar un PNG a un bloque Imagen y comprobar que el mensaje se entiende.
 
@@ -26,6 +26,8 @@ Actualizado: 07/12/2026
 - [ ] **Otros sitios salesianos en `C:\dev\www`:** revisar qué merece repositorio en GitHub (código propio) y qué va a los backups de Drive (sitios completos).
 
 ## Hecho
+
+- [x] 07/12 — `/root/respaldo-boletin/` borrado (restos de octubre: fotos originales, copias `.sql` y `.tgz`; 6,5 GB), sin descargarlo, por decisión de Rodolfo. Scripts y listas guardados en `_insumos`. Cuota: de 11,85 a 6,47 GB.
 
 - [x] 07/12 — `session.gc_divisor` en las demás versiones de PHP: no hace falta tocarlas. De 46 sitios del VPS, 45 usan ea-php84 (ya corregido) y solo mariareina.net (`itin3r4`) usa ea-php83, sin ningún aviso en sus registros.
 
