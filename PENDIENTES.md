@@ -12,7 +12,7 @@ Actualizado: 07/12/2026
 
 - [ ] **Enviar a TVP el informe corregido** (`261207 boletinsalesiano.pe - Informe de optimización`, Word y PDF en OneDrive). Revisarlo antes en Word.
 - [ ] **CSS crítico:** comprobar a simple vista, en un móvil real, que la portada no parpadea al cargar. Técnicamente está bien montado: 65 KB de CSS crítico en línea y 6 hojas de estilo diferidas (07/12).
-- [ ] **Autores sin foto que siguen publicando:** `rluna` (firma «CSC»), Juan Uriel, Andrea Buenaño, Angela Hidalgo, Miguel Seminario, sdb, Agencia ANS y Líderes en Comunicación, entre otros. Decidir si `rluna` debe firmar como «Centro Salesiano de Comunicación» (o pasar sus noticias a `CSC`) y conseguir las imágenes que falten.
+- [ ] **Autores sin foto que siguen publicando:** `rluna` (firma «CSC»), Juan Uriel, Andrea Buenaño, Angela Hidalgo, P. Miguel Seminario, sdb, Agencia ANS y Líderes en Comunicación, entre otros. Decidir si `rluna` debe firmar como «Centro Salesiano de Comunicación» (o pasar sus noticias a `CSC`) y conseguir las imágenes que falten.
 - [ ] **Cuentas inactivas:** 15 suscriptores de 2023-2024 sin actividad y 11 colaboradores sin ninguna noticia. Revisar si deben seguir existiendo.
 - [ ] **Apartado el 07/12 en `borrar/avatares-2026-12-07`** (script, tabla e imágenes de trabajo): borrar dentro de unos días.
 - [ ] **`respaldos/`** (1,8 MB, más la BD del 07/12 y la de antes de los autores): no se borra hasta que haya copias externas.
@@ -29,7 +29,7 @@ Actualizado: 07/12/2026
 
 ## Hecho
 
-- [x] 07/12 — Avatares de autores: 27 cuentas nuevas (`@comunicadores.red`) y 14 existentes con foto y cargo; 41 avatares locales, sin Gravatar. Padres con el formato «Nombre Apellido, sdb».
+- [x] 07/12 — Avatares de autores: 27 cuentas nuevas (`@comunicadores.red`) y 14 existentes con foto y cargo; 41 avatares locales, sin Gravatar. Padres con el formato «P. Nombre Apellido, sdb» (13 cuentas).
 
 - [x] 07/12 — `/root/respaldo-boletin/` borrado (restos de octubre: fotos originales, copias `.sql` y `.tgz`; 6,5 GB), sin descargarlo, por decisión de Rodolfo. Scripts y listas guardados en `_insumos`. Cuota: de 11,85 a 6,47 GB.
 
