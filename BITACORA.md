@@ -2,6 +2,14 @@
 
 Las entradas más recientes, arriba.
 
+## 10/12/2026
+
+- **Rol «Redactor CSC» para la cuenta `CSC`** (`redactor_csc`): el rol Redactor más `gestionar_firmas`. `rluna` sigue como Redactor, sin estos permisos.
+  - **Fotos de las firmas:** mu-plugin nuevo `firmas-autores.php`, que añade al menú la página «Firmas de autores». Lista las 70 cuentas que pueden firmar (colaboradores, redactores y editor; nunca administradores) y permite poner, cambiar o quitar su foto de Simple Local Avatars eligiéndola en la biblioteca de medios. Después purga LiteSpeed y, por `sincronizar-caches.php`, WP Super Cache. No da acceso a perfiles, correos, contraseñas ni roles. Probado como `CSC`: cambió y quitó la foto de `mgonzales`, que quedó como estaba, sin foto; el intento sobre el administrador se rechaza. Deshacer: mover el archivo a `borrar/`.
+  - **Jetpack Estadísticas:** `redactor_csc` añadido a `stats_options[roles]`. Ahora pueden verlas el administrador y `CSC`.
+  - **Site Kit:** Analytics 4 y Search Console compartidos con `redactor_csc` en modo solo lectura; la gestión sigue a cargo del propietario, la cuenta 1. La primera vez, `CSC` verá una pantalla de bienvenida y entrará al panel al pulsar el botón.
+  - Copias previas en `respaldos/`: `wpyo_user_roles-antes-redactor-csc-2026-12-10.json`, `stats_options-antes-2026-12-10.json` y `googlesitekit_dashboard_sharing-antes-2026-12-10.json`. Deshacer el rol: `wp user set-role CSC redactor` y `wp role delete redactor_csc`.
+
 ## 07/12/2026
 
 - **Roles reorganizados (decisión de Rodolfo):** solo publican y eligen firmas `rluna`, `CSC`, `jjurado` y `3dubr1dg3s`; las demás cuentas son firmas que se asignan. `CSC` pasa de autor a **Redactor**. **33 cuentas pasan de autor a colaborador**: las 12 nuevas de esta sesión y 21 antiguas (de `jnavarro` a `mgonzales`, incluida `rodolfovelardeg`). Antes se comprobó que ninguna tenía ediciones propias desde junio; las únicas con acceso este año eran `rodolfovelardeg` (24/11) y `CSC`. Sus noticias publicadas no cambian; los borradores de `nleon`, `aguerrero` y `dfranco` se conservan. Resultado: 1 administrador, 1 editor, 2 redactores, 67 colaboradores y 15 suscriptores. Verificado: `CSC` ve el selector de autor (71 cuentas, entre ellas `jnavarro` y `fattard`) y las páginas de autor responden 200. Copia previa: `respaldos/roles-antes-colaboradores-2026-12-07.tsv` (deshacer: devolver a cada cuenta el rol que figura ahí).

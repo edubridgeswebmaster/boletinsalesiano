@@ -1,11 +1,12 @@
 # Pendientes — boletinsalesiano.pe
 
-Actualizado: 07/12/2026
+Actualizado: 10/12/2026
 
 ## En curso
 
 - [ ] **⚠ URGENTE: copias de seguridad.** Diagnóstico del 07/12: el VPS **no hace ninguna copia** (backups de cPanel desactivados, `BACKUPENABLE: 'no'`; `/backup` vacío; rclone instalado pero sin configurar). La única copia completa es la del PC de Rodolfo, anterior al 24/11 (además, BD del 07/12 en `respaldos/db-2026-12-07.sql.gz`, dentro del propio servidor). Hay que respaldar 6,3 GB de archivos y 81 MB de base de datos. **Decisión (07/12): las copias se harán fuera del servidor creando una instancia de backup en el panel edubridges.com/cx**, como último paso de esta tanda. En el servidor ya está el ejecutor de edubridges (`/root/ejecutor-vps/`, del 20/10), sin este sitio configurado; al configurarlo, dejar ese directorio con permisos 700 (hoy `drwx---rwx`). Después: (1) **quitar `/root/mantenimiento/`** (script y configuración de rclone instalados el 07/12 y sin usar) para que no haya dos sistemas de copias; (2) quitar `respaldos/db-2026-12-07.sql.gz` cuando cx haya hecho la primera copia externa; (3) fijar la retención y el informe automático.
 - [ ] **Archivar los 3 chats del grupo boletinsalesiano.pe** en Cowork cuando cada uno haya volcado lo pendiente.
+- [ ] **Prueba de `CSC` (10/12):** entrar con su cuenta, cambiar una foto en «Firmas de autores», abrir Jetpack › Estadísticas y Site Kit (pulsar la bienvenida la primera vez) y elegir la firma de una noticia.
 - [ ] **Prueba en el editor de bloques:** como Autor, arrastrar un PNG a un bloque Imagen y comprobar que el mensaje se entiende.
 
 ## Próximos
@@ -29,6 +30,7 @@ Actualizado: 07/12/2026
 
 ## Hecho
 
+- [x] 10/12 — `CSC` con rol «Redactor CSC»: página «Firmas de autores» para las fotos, y acceso a Jetpack Estadísticas y a Site Kit (Analytics y Search Console, solo lectura).
 - [x] 07/12 — Roles: `CSC` y `rluna` como Redactor; 33 cuentas de autor pasan a colaborador (solo firmas).
 - [x] 07/12 — Rol «Redactor» (Autor + editar noticias ajenas) para `rluna`: elige la firma de sus publicaciones sin tocar páginas ni ajustes.
 - [x] 07/12 — Avatares de autores: 27 cuentas nuevas (`@comunicadores.red`) y 14 existentes con foto y cargo; 41 avatares locales, sin Gravatar. Padres con el formato «P. Nombre Apellido, sdb» (13 cuentas).
