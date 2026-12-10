@@ -4,6 +4,10 @@ Actualizado: 10/12/2026
 
 ## En curso
 
+- [ ] **Imagen 20015** (carátula de 600 px del N° 352 subida a mano el 10/12): el iframe ya usa la 20024, así que queda sin uso; comprobar que no se usa en ninguna parte y apartarla.
+- [ ] **Copia en turin** `/home/sale50nl/respaldos/boletin-auto-antes-2026-12-10/`: borrar dentro de unos días si el modo automático va bien.
+- [ ] **`borrar/boletin-trabajo/`** (PDF y JPG de trabajo del N° 352, 10 MB): borrar dentro de unos días.
+
 - [ ] **⚠ URGENTE: copias de seguridad.** Diagnóstico del 07/12: el VPS **no hace ninguna copia** (backups de cPanel desactivados, `BACKUPENABLE: 'no'`; `/backup` vacío; rclone instalado pero sin configurar). La única copia completa es la del PC de Rodolfo, anterior al 24/11 (además, BD del 07/12 en `respaldos/db-2026-12-07.sql.gz`, dentro del propio servidor). Hay que respaldar 6,3 GB de archivos y 81 MB de base de datos. **Decisión (07/12): las copias se harán fuera del servidor creando una instancia de backup en el panel edubridges.com/cx**, como último paso de esta tanda. En el servidor ya está el ejecutor de edubridges (`/root/ejecutor-vps/`, del 20/10), sin este sitio configurado; al configurarlo, dejar ese directorio con permisos 700 (hoy `drwx---rwx`). Después: (1) **quitar `/root/mantenimiento/`** (script y configuración de rclone instalados el 07/12 y sin usar) para que no haya dos sistemas de copias; (2) quitar `respaldos/db-2026-12-07.sql.gz` cuando cx haya hecho la primera copia externa; (3) fijar la retención y el informe automático.
 - [ ] **Archivar los 3 chats del grupo boletinsalesiano.pe** en Cowork cuando cada uno haya volcado lo pendiente.
 - [ ] **Prueba de `CSC` (10/12):** entrar con su cuenta, cambiar una foto en «Firmas de autores», abrir Jetpack › Estadísticas y Site Kit (pulsar la bienvenida la primera vez) y elegir la firma de una noticia.
@@ -30,6 +34,9 @@ Actualizado: 10/12/2026
 
 ## Hecho
 
+- [x] 10/12 — Proceso «Nueva edición del Boletín» (`scripts/boletin/`) y **N° 352 publicado** (entrada 20026).
+- [x] 10/12 — Iframe del pie en modo automático (documentos.salesianos.online): enlaza a la publicación de la última edición.
+- [x] 10/12 — Portada: «Revista BS» excluida de la cuadrícula superior.
 - [x] 10/12 — `CSC` con rol «Redactor CSC»: página «Firmas de autores» para las fotos, y acceso a Jetpack Estadísticas y a Site Kit (Analytics y Search Console, solo lectura).
 - [x] 07/12 — Roles: `CSC` y `rluna` como Redactor; 33 cuentas de autor pasan a colaborador (solo firmas).
 - [x] 07/12 — Rol «Redactor» (Autor + editar noticias ajenas) para `rluna`: elige la firma de sus publicaciones sin tocar páginas ni ajustes.

@@ -28,6 +28,10 @@ Al empezar, lee en este orden: `PENDIENTES.md`, `BITACORA.md` (las entradas más
 - Al terminar en el servidor: `chown` al usuario `b0let1n` y borrar cualquier `error_log` de root dentro de `public_html`.
 - Si cambian archivos del servidor, recordar ejecutar `scripts\traer-del-servidor.ps1` (PowerShell) antes del commit.
 
+## Nueva edición del Boletín Salesiano
+
+Cuando Rodolfo diga que hay un Boletín nuevo en documentos.salesianos.online, seguir `scripts/boletin/PROCESO.md` (script `scripts/boletin/nuevo-boletin.php`, clona la plantilla 8900 en borrador).
+
 ## Al cerrar cada tanda de trabajo
 
 1. Añade las entradas a `BITACORA.md` bajo la fecha (más recientes arriba).
